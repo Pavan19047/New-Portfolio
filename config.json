@@ -1,0 +1,224 @@
+{
+  "personal": {
+    "name": "Pavan K",
+    "title": "Software Engineer | Full Stack Development",
+    "avatar": "👨‍💻",
+    "status": {
+      "available": true,
+      "message": "Open to Full-Time Opportunities",
+      "gradient": "linear-gradient(135deg, #00ff88 0%, #00cc66 100%)"
+    },
+    "bio": [
+      "Product Engineer at Gainge Campus, building scalable full-stack applications with React, NestJS, GraphQL, and MySQL serving 1,000+ users and 50K+ monthly API requests.",
+      "AI/ML Engineer with expertise in TensorFlow, PyTorch, YOLOv8, NLP, and Computer Vision, building production-grade intelligent systems.",
+      "Samsung Innovation Campus AI graduate and hackathon winner with 75.56% score in TCS NQT, passionate about innovative solutions and continuous learning."
+    ],
+    "stats": [
+      { "label": "Experience", "value": "1+ Year" },
+      { "label": "Projects", "value": "5+" },
+      { "label": "Technologies", "value": "25+" },
+      { "label": "CGPA", "value": "8.02/10" }
+    ],
+    "resumeUrl": "https://drive.google.com/file/d/YOUR_RESUME_ID/view",
+    "resumeFileName": "Pavan_K_Resume.pdf"
+  },
+  "experience": [
+    {
+      "title": "Product Engineer | Full Stack & AI",
+      "company": "Gainge Campus (가인지캠퍼스)",
+      "period": "November 2025 - Present",
+      "location": "Remote, South Korea",
+      "description": "Building full-stack applications for EdTech and FinTech platforms using React, NestJS, GraphQL, and MySQL. Architecting scalable backend services supporting 1,000+ users and 50K+ monthly API requests. Integrating AI-powered features and reducing release timelines by 20%+ through optimized CI/CD processes."
+    },
+    {
+      "title": "AI Intern",
+      "company": "Samsung Innovation Campus",
+      "period": "June 2025 - November 2025",
+      "location": "Bengaluru, India",
+      "description": "Completed 300+ hours of advanced AI/ML training in deep learning and computer vision. Built AI-based supply chain system with 95% object detection accuracy. Won 1st place among 40+ teams in MINI Hackathon."
+    },
+    {
+      "title": "Frontend Developer Intern",
+      "company": "Gainge Campus (가인지캠퍼스)",
+      "period": "August 2025 - October 2025",
+      "location": "Remote, South Korea",
+      "description": "Developed reusable React components reducing UI development time by 35%. Integrated GraphQL APIs improving data fetching performance by 30%. Enhanced code quality through peer reviews and documentation."
+    },
+    {
+      "title": "Research Intern",
+      "company": "Presidency University Build Club",
+      "period": "February 2025 - August 2025",
+      "location": "Bengaluru, India",
+      "description": "Mentored 30+ students on IoT and software engineering projects. Organized 3 large-scale hackathons with 200+ participants. Improved project delivery quality and timelines by 40%."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Smart Helpdesk Ticketing Solution for IT Services",
+      "description": "Designed and owned an AI-powered IT ticketing platform to improve support efficiency and reduce resolution time. Implemented NLP-based automation to classify and route 5K+ tickets monthly. Built secure backend services with JWT authentication and role-based access control. Developed SaaS dashboards for SLA tracking, analytics, and operational insights. Reduced manual ticket handling effort by 40% through workflow automation.",
+      "emoji": "🎫",
+      "tags": ["React", "Node.js", "MongoDB", "NLP"],
+      "gradient": "linear-gradient(135deg, #6366f1 0%, #22d3ee 100%)"
+    },
+    {
+      "name": "AI Supply Chain Hub",
+      "description": "Built AI-driven inventory monitoring system for real-time stock visibility. Designed FastAPI microservices for low-latency data processing. Integrated Google Gemini API for demand forecasting and logistics optimization. Reduced inventory losses and stock-out risks by 20%.",
+      "emoji": "🏭",
+      "tags": ["React.js", "FastAPI", "YOLOv8", "MongoDB"],
+      "gradient": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)"
+    },
+    {
+      "name": "EV Battery Digital Twin",
+      "description": "Designed digital twin platform simulating real-time EV battery behavior. Trained ML models to predict degradation and failure patterns. Built distributed pipelines using Kafka, MQTT, and TimescaleDB. Developed Grafana dashboards for predictive maintenance. Integrated Docker and MLflow for deployment and experiment tracking.",
+      "emoji": "🔋",
+      "tags": ["Python", "Scikit-learn", "Docker", "Grafana", "Kafka"],
+      "gradient": "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)"
+    },
+    {
+      "name": "FixitHub",
+      "description": "Built service booking platform supporting 500+ users. Developed REST APIs for scheduling, authentication, and notifications. Implemented JWT-based security and role management. Built recommendation engine improving service matching accuracy by 25%.",
+      "emoji": "🔧",
+      "tags": ["React.js", "Node.js", "MongoDB", "PyTorch"],
+      "gradient": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)"
+    },
+    {
+      "name": "SECURE-T",
+      "description": "Developed AI-powered security turret using computer vision. Trained CNN models achieving 92% detection accuracy. Integrated OpenCV with Arduino-based motion control. Optimized latency for continuous surveillance.",
+      "emoji": "🛡️",
+      "tags": ["Python", "OpenCV", "TensorFlow", "Arduino"],
+      "gradient": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)"
+    }
+  ],
+  "techStack": {
+    "title": "Tech Arsenal",
+    "description": "Technologies I work with to build exceptional products",
+    "featured": [
+      { "name": "React", "icon": "⚛️", "color": "#61DAFB", "yearsOfExp": "2+" },
+      { "name": "Node.js", "icon": "🟢", "color": "#339933", "yearsOfExp": "2+" },
+      { "name": "Python", "icon": "🐍", "color": "#3776AB", "yearsOfExp": "3+" },
+      { "name": "TypeScript", "icon": "📘", "color": "#3178C6", "yearsOfExp": "1.5+" },
+      { "name": "GraphQL", "icon": "🔷", "color": "#E10098", "yearsOfExp": "1+" },
+      { "name": "MongoDB", "icon": "🍃", "color": "#47A248", "yearsOfExp": "2+" },
+      { "name": "Docker", "icon": "🐳", "color": "#2496ED", "yearsOfExp": "1.5+" },
+      { "name": "TensorFlow", "icon": "🧠", "color": "#FF6F00", "yearsOfExp": "1+" }
+    ]
+  },
+  "skills": [
+    {
+      "category": "Languages",
+      "items": [
+        { "name": "JavaScript", "level": 90 },
+        { "name": "TypeScript", "level": 85 },
+        { "name": "Python", "level": 88 },
+        { "name": "Java", "level": 75 },
+        { "name": "C++", "level": 72 },
+        { "name": "SQL", "level": 82 }
+      ]
+    },
+    {
+      "category": "Frontend",
+      "items": [
+        { "name": "React.js", "level": 90 },
+        { "name": "HTML5", "level": 95 },
+        { "name": "CSS3", "level": 92 },
+        { "name": "Responsive Design", "level": 90 }
+      ]
+    },
+    {
+      "category": "Backend",
+      "items": [
+        { "name": "Node.js", "level": 88 },
+        { "name": "NestJS", "level": 85 },
+        { "name": "Express.js", "level": 85 },
+        { "name": "FastAPI", "level": 80 },
+        { "name": "GraphQL", "level": 85 },
+        { "name": "REST APIs", "level": 90 }
+      ]
+    },
+    {
+      "category": "Databases",
+      "items": [
+        { "name": "MySQL", "level": 85 },
+        { "name": "MongoDB", "level": 82 },
+        { "name": "TimescaleDB", "level": 75 }
+      ]
+    },
+    {
+      "category": "Cloud & DevOps",
+      "items": [
+        { "name": "Docker", "level": 80 },
+        { "name": "CI/CD", "level": 82 },
+        { "name": "Git/GitHub", "level": 92 },
+        { "name": "Linux", "level": 78 },
+        { "name": "Agile/Scrum", "level": 85 }
+      ]
+    },
+    {
+      "category": "AI/ML",
+      "items": [
+        { "name": "TensorFlow", "level": 82 },
+        { "name": "PyTorch", "level": 80 },
+        { "name": "Scikit-learn", "level": 82 },
+        { "name": "YOLOv8", "level": 78 },
+        { "name": "NLP", "level": 75 },
+        { "name": "Computer Vision", "level": 80 },
+        { "name": "MLOps", "level": 72 },
+        { "name": "Pandas", "level": 88 },
+        { "name": "NumPy", "level": 88 }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science and Engineering",
+      "institution": "Presidency University, Bangalore",
+      "period": "November 2022 - May 2026",
+      "description": "CGPA: 8.02/10 (Distinction). Specialized in Full Stack Development, AI/ML, and IoT systems. Active member of Build Club conducting research and mentoring student teams.",
+      "icon": "🎓"
+    }
+  ],
+  "certifications": [
+    "Microsoft Power BI Data Analyst (2026)",
+    "AI Agents Intensive Course - Google (2025)",
+    "AI & ML - Samsung Innovation Campus (2025)",
+    "PyTorch for Deep Learning - Udemy (2024)",
+    "The Complete JavaScript Course - Udemy (2024)",
+    "100 Days of Code: Python - Udemy (2024)"
+  ],
+  "achievements": [
+    "Winner, Samsung Mini Hackathon (2025)",
+    "Best Innovator Award, Presidency University (2025)",
+    "Semi-Finalist, Build to Innovate Challenge (2024)",
+    "4th Place, MedCuore Tech Challenge, IIT Madras (2023)",
+    "TCS iON NQT - IT: Overall Score 75.56% (2266.84/3000) - Jan 2026",
+    "Strong performance in Numerical, Verbal, and Reasoning Aptitude",
+    "Qualified Python Hands-On Programming Assessment",
+    "High scores in motivation and leadership traits (Psychometric Assessment)"
+  ],
+  "contact": {
+    "greeting": "Let's Build Something Amazing Together",
+    "message": "I'm always excited to collaborate on innovative projects, especially in web development and digital education. Feel free to reach out!",
+    "links": [
+      {
+        "icon": "📧",
+        "text": "pavandimpu1234@gmail.com",
+        "url": "mailto:pavandimpu1234@gmail.com"
+      },
+      {
+        "icon": "💼",
+        "text": "LinkedIn",
+        "url": "https://www.linkedin.com/in/pavan-k-804612250/"
+      },
+      {
+        "icon": "🐙",
+        "text": "GitHub: Pavan19047",
+        "url": "https://github.com/Pavan19047"
+      },
+      {
+        "icon": "📱",
+        "text": "+91 7760895008",
+        "url": "tel:+917760895008"
+      }
+    ]
+  }
+}
